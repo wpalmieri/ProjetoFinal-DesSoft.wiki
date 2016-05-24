@@ -19,35 +19,35 @@ Nota: Depois de escolhido o Pokemon, a única maneira de mudá-lo é reiniciando
 
 Depois de escolher seu Pokemon ou caso tenha escolhido a opção Continuar no Menu Principal o usuário irá ver o Menu do Tamagotchi. Esse menu é composto por diferentes objetos, como:  
    
-   Level - É determinada pela experiência que o Pokemon possui, essa experiência cresce por meio da interação com o seu Tamagotchi (alimentar, dar banho e colocar para dormir) e com o passar dos dias. Quando o seu bichinho chegar a um determinado level ele evolui.
+* Level - É determinada pela experiência que o Pokemon possui, essa experiência cresce por meio da interação com o seu Tamagotchi (alimentar, dar banho e colocar para dormir) e com o passar dos dias. Quando o seu bichinho chegar a um determinado level ele evolui.
    
-   Dia - Os dias passam e tem como principal função marcar a idade do seu Tamagotchi e usado como medição para o recebimento de experiência e dinheiro.
+* Dia - Os dias passam e tem como principal função marcar a idade do seu Tamagotchi e usado como medição para o recebimento de experiência e dinheiro.
 
-   Botão de Loja - Ao clicar nesse botão o usuário será levado para a página da Loja
+* Botão de Loja - Ao clicar nesse botão o usuário será levado para a página da Loja
 
-   Fome e botão de alimentar (garfo e faca) - A fome diminui com o tempo e ao chegar em zero seu Tamagotchi morre. Para impedir que isso aconteça o usuário deve comprar alimentos na loja e usá-los em seu Pokemon, caso o jogador não tenha alimentos restantes ele terá que comprar mais na loja, caso contrário não conseguirá alimentar seu bichinho. O botão de alimentar só funciona quando há alimento disponível.
+* Fome e botão de alimentar (garfo e faca) - A fome diminui com o tempo e ao chegar em zero seu Tamagotchi morre. Para impedir que isso aconteça o usuário deve comprar alimentos na loja e usá-los em seu Pokemon, caso o jogador não tenha alimentos restantes ele terá que comprar mais na loja, caso contrário não conseguirá alimentar seu bichinho. O botão de alimentar só funciona quando há alimento disponível.
 
-   Limpeza e botão de limpeza (banheira) - A limpeza diminui com o tempo e ao chegar em zero ocorrerá um decréscimo na experiência do jogador. Para evitar que isso aconteça o usuário deve comprar o sabão na loja e usá-lo em seu Pokemon, caso o jogador não tenha sabão restante ele terá que comprar mais na loja, caso contrário não conseguirá limpar seu bichinho. O botão de limpeza só funciona quando há sabão disponível.
+* Limpeza e botão de limpeza (banheira) - A limpeza diminui com o tempo e ao chegar em zero ocorrerá um decréscimo na experiência do jogador. Para evitar que isso aconteça o usuário deve comprar o sabão na loja e usá-lo em seu Pokemon, caso o jogador não tenha sabão restante ele terá que comprar mais na loja, caso contrário não conseguirá limpar seu bichinho. O botão de limpeza só funciona quando há sabão disponível.
 
-   Sono e botão de sono (cama) - O sono diminui com o tempo e ao clicar no e ao chegar em zero seu Tamagotchi dorme por um tempo, desabilitando outas funções, como alimentar e limpar. O café serve para impedir que o Pokemon durma e ele também pode ser comprado na loja.
+* Sono e botão de sono (cama) - O sono diminui com o tempo e ao clicar no e ao chegar em zero seu Tamagotchi dorme por um tempo, desabilitando outas funções, como alimentar e limpar. O café serve para impedir que o Pokemon durma e ele também pode ser comprado na loja.
 
-   Tamagotchi - O tamagotchi é seu bichinho e ele irá avisar quando estiver precisando do usuário (quando estiver com fome, sono ou esteja sujo). 
+* Tamagotchi - O tamagotchi é seu bichinho e ele irá avisar quando estiver precisando do usuário (quando estiver com fome, sono ou esteja sujo). 
 
-   Botões ao lado do Tamagotchi - Esses botões servem para mostrar os itens que o usuário possui em seu inventário. Quando os botões estiverem desativados o usuário ainda não possui aquele objeto. Os itens podem ser comprados na loja do jogo. Vale ressaltar o Rare Candy (o que parece uma bala azul), que é parecido com os botões de alimento e limpeza, pois funciona apenas quando for comprado na loja e ao ser usado aumenta a experiência do jogador em 50, que é o equivalente a um level.
+* Botões ao lado do Tamagotchi - Esses botões servem para mostrar os itens que o usuário possui em seu inventário. Quando os botões estiverem desativados o usuário ainda não possui aquele objeto. Os itens podem ser comprados na loja do jogo. Vale ressaltar o Rare Candy (o que parece uma bala azul), que é parecido com os botões de alimento e limpeza, pois funciona apenas quando for comprado na loja e ao ser usado aumenta a experiência do jogador em 50, que é o equivalente a um level.
 
 
 
 Ao clicar no botão da loja o usuário verá itens que poderá comprar. Esses itens são:
    
-   Bigode, Óculos, Chapéu, Super Rod e Pôster - Esses itens são puramente decorativos, uma vez que não apresentam mudança alguma no Tamagotchi além da estética.
+* Bigode, Óculos, Chapéu, Super Rod e Pôster - Esses itens são puramente decorativos, uma vez que não apresentam mudança alguma no Tamagotchi além da estética.
 
-   Carne - A carne serve como alimento para o Tamagotchi, o usuário já começa com algumas, mas deverá comprar mais ao longo do tempo.
+* Carne - A carne serve como alimento para o Tamagotchi, o usuário já começa com algumas, mas deverá comprar mais ao longo do tempo.
 
-   Sabão - O sabão serve como forma de limpeza para o Tamagotchi, o usuário já começa com algumas, mas deverá comprar mais ao longo do tempo.
+* Sabão - O sabão serve como forma de limpeza para o Tamagotchi, o usuário já começa com algumas, mas deverá comprar mais ao longo do tempo.
 
-   Café - O café serve como maneira de impedir que o Tamagotchi durma sem causar problemas, o usuário já começa com algumas, mas deverá comprar mais ao longo do tempo.
+* Café - O café serve como maneira de impedir que o Tamagotchi durma sem causar problemas, o usuário já começa com algumas, mas deverá comprar mais ao longo do tempo.
 
-   Rare Candy - O rare candy serve como maneira de aumentar a experiência do Tamagotchi, o usuário não começa com elas, e não é necessário comprar ao longo do jogo, mas é uma ajuda.  
+* Rare Candy - O rare candy serve como maneira de aumentar a experiência do Tamagotchi, o usuário não começa com elas, e não é necessário comprar ao longo do jogo, mas é uma ajuda.  
 
 O dinheiro do jogo também pode ser visto nessa página, além do botão usado para voltar para o menu tamagotchi. O dinheiro é usado para comprar os itens e o usuário ganha automaticamente com o passar dos dias do jogo.
 
