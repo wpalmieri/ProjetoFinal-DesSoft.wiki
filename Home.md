@@ -48,3 +48,7 @@ Ao clicar no botão da loja o usuário verá itens que poderá comprar. Esses it
    Café - O café serve como maneira de impedir que o Tamagotchi durma sem causar problemas, o usuário já começa com algumas, mas deverá comprar mais ao longo do tempo.
 
    Rare Candy - O rare candy serve como maneira de aumentar a experiência do Tamagotchi, o usuário não começa com elas, e não é necessário comprar ao longo do jogo, mas é uma ajuda.  
+
+O dinheiro do jogo também pode ser visto nessa página, além do botão usado para voltar para o menu tamagotchi. O dinheiro é usado para comprar os itens e o usuário ganha automaticamente com o passar dos dias do jogo.
+
+Divirta-se!
