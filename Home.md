@@ -29,7 +29,7 @@ Depois de escolher seu Pokemon ou caso tenha escolhido a opção Continuar no Me
 
 * Limpeza e botão de limpeza (banheira) - A limpeza diminui com o tempo e ao chegar em zero ocorrerá um decréscimo na experiência do jogador. Para evitar que isso aconteça o usuário deve comprar o sabão na loja e usá-lo em seu Pokemon, caso o jogador não tenha sabão restante ele terá que comprar mais na loja, caso contrário não conseguirá limpar seu bichinho. O botão de limpeza só funciona quando há sabão disponível.
 
-* Sono e botão de sono (cama) - O sono diminui com o tempo e ao clicar no e ao chegar em zero seu Tamagotchi dorme por um tempo, desabilitando outas funções, como alimentar e limpar. O café serve para impedir que o Pokemon durma e ele também pode ser comprado na loja.
+* Sono e botão de sono (cama) - O sono diminui com o tempo e ao clicar no e ao chegar em zero seu Tamagotchi dorme por um tempo, desabilitando outas funções, como alimentar e limpar, é importante saber que o pokemon só irá ficar com sono quando seu status estiver menor que 70 e só irá dormir quando estiver com sono. O café serve para impedir que o Pokemon durma e ele também pode ser comprado na loja.
 
 * Tamagotchi - O tamagotchi é seu bichinho e ele irá avisar quando estiver precisando do usuário (quando estiver com fome, sono ou esteja sujo). 
 
