@@ -35,6 +35,8 @@ Depois de escolher seu Pokemon ou caso tenha escolhido a opção Continuar no Me
 
 * Botões ao lado do Tamagotchi - Esses botões servem para mostrar os itens que o usuário possui em seu inventário. Quando os botões estiverem desativados o usuário ainda não possui aquele objeto. Os itens podem ser comprados na loja do jogo. Vale ressaltar o Rare Candy (o que parece uma bala azul), que é parecido com os botões de alimento e limpeza, pois funciona apenas quando for comprado na loja e ao ser usado aumenta a experiência do jogador em 50, que é o equivalente a um level.
 
+É muito importante pensar bem em como gastar o dinheiro, uma vez que o usuário só começa com 10 de cada consumível e administrá-los bem é fundamental para conseguir manter o Tamagotchi vivo.
+
 
 
 Ao clicar no botão da loja o usuário verá itens que poderá comprar. Esses itens são:
