@@ -12,6 +12,8 @@ Para a confecção desse programa foi usado Tkinter, então não será necessár
 Quando o jogo for iniciado o usuário verá uma tela onde estará escrito "Seja um Treinador", além de dois botões, um para continuar o seu jogo atual e o outro para iniciar um novo jogo. Se o usuário não possuir um Save ou quiser reiniciá-lo deverá escolher a opção Novo Jogo (caso o usuário não possua um Save essa será a única opção disponível) e caso queira continuar seu jogo anterior deverá escolher a opção Continuar.
 Nota: Esse jogo só possui um espaço para salvar, então caso o usuário tenha um jogo escolha a opção Novo Jogo, seu Save antigo será apagado para dar espaço ao recém criado.
 
+![Menu Principal](C:\Users\Usuario\Documents\Insper\D.S\Tamagotchi\Wiki Fotos\Menu Principal.png)
+
 
 Caso o usuário tenha escolhido a opção Novo Jogo ele será direcionado a uma página chamada "Escolha seu Tamagotchi" que terá três botões com uma imagem de um Pokemon cada. Essa página serve para dar para o usuário a escolha de que Tamagotchi quer criar. Quando for decidido, para prosseguir é só clicar no botão do Pokemon escolhido.
 Nota: Depois de escolhido o Pokemon, a única maneira de mudá-lo é reiniciando o Save e escolhendo a opção Novo Jogo.
